@@ -17,3 +17,8 @@
 > **How to gesture circles**
 > 
 > Circles can go outside of the key -- they just need to start in the key
+
+> [!TIP]
+> **Swiping to the corners of a key**
+> 
+> When swiping to the corner of a key, it's the angle of the swipe that matters, not the fact you swipe through the letter/symbol -- if you make the keys rectangular by adjusting the keyboard height, the direction you need to swipe is the same as it was when they were square
