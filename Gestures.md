@@ -23,3 +23,9 @@
 > **Gesturing circles**
 > 
 > Circles can go outside of the key -- they just need to start in the key
+
+# Behaviour -> Enable fast actions
+Fast actions are enabled by default. They make…
+- Swiping on backspace (both left and right) select text and delete the selected text when released
+- Swiping on spacebar move the cursor
+	- Tap the cut/copy/voice input/paste button to enter selection mode -- this makes swiping the spacebar select text instead of just moving the cursor
