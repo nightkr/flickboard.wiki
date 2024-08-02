@@ -26,5 +26,7 @@
 # Behaviour -> Enable fast actions
 Fast actions are enabled by default. They make…
 - Swiping on backspace (both left and right) select text and delete the selected text when released
+	- Use shift to make swiping change the selection by word rather than just character
 - Swiping on spacebar move the cursor
+	- Use shift to make swiping change the selection by word rather than just character
 	- Tap the cut/copy/voice input/paste button to enter selection mode -- this makes swiping the spacebar select text instead of just moving the cursor
