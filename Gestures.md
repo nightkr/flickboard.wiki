@@ -7,8 +7,8 @@
 	- Lowercase the first letter
 	- Lowercase all the letters
 - Long press makes numbers (only for that tap)
-- Counter-clockwise circle backspace (or swipe left and back) for deleting a word
-- Clockwise circle backspace (or swipe right and back) to delete a word in front of the cursor
+- Counter-clockwise circle or swipe left and back on backspace for deleting a word
+- Clockwise circle, swipe right and back, or long press on backspace to delete a word in front of the cursor
 - Swipe right from backspace to delete a character in front of the cursor
 - Swipe down from enter for "zalgo mode"
 - Circle the layout switch button to chance handedness (if the layout you're using makes it so that tapping it switches to numbers view)
