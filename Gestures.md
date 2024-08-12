@@ -17,7 +17,7 @@
 	- Swipe up to toggle showing symbols
 	- Drag-up-right for Ctrl
 		- Drag-up-right and back for Esc
-	- Drag-up-left Alt
+	- Drag-up-left for Alt
 
 > [!TIP]
 > **Swiping to the corners of a key**
