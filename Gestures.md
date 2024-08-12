@@ -16,6 +16,7 @@
 - Spacebar
 	- Swipe up to toggle showing symbols
 	- Drag-up-right for Ctrl
+		- Drag-up-right and back for Esc
 	- Drag-up-left Alt
 
 > [!TIP]
