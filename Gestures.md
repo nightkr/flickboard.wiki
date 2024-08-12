@@ -14,6 +14,7 @@
 - Swipe down from enter for "zalgo mode"
 - Circle the layout switch button to chance handedness (if the layout you're using makes it so that tapping it switches to numbers view)
 - Spacebar
+	- Swipe up to toggle showing symbols
 	- Drag-up-right for Ctrl
 	- Drag-up-left Alt
 
