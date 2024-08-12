@@ -10,8 +10,12 @@
 - Counter-clockwise circle or swipe left and back on backspace for deleting a word
 - Clockwise circle, swipe right and back, or long press on backspace to delete a word in front of the cursor
 - Swipe right from backspace to delete a character in front of the cursor
+- Swipe up from spacebar to toggle showing symbols
 - Swipe down from enter for "zalgo mode"
 - Circle the layout switch button to chance handedness (if the layout you're using makes it so that tapping it switches to numbers view)
+- Spacebar
+	- Drag-up-right for Ctrl
+	- Drag-up-left Alt
 
 > [!TIP]
 > **Swiping to the corners of a key**
@@ -30,3 +34,16 @@ Fast actions are enabled by default. They make…
 - Swiping on spacebar move the cursor
 	- Use shift to make swiping change the selection by word rather than just character
 	- Tap the cut/copy/voice input/paste button to enter selection mode -- this makes swiping the spacebar select text instead of just moving the cursor
+
+# Long swipes
+## Space
+Swipe from…
+- a to i
+- h to r
+- t to s
+
+## Backspace
+Swipe from…
+- i to a
+- r to h
+- s to t
