@@ -37,7 +37,7 @@ Fast actions are enabled by default. They make…
 	- Use shift to make swiping change the selection by word rather than just character
 	- Tap the cut/copy/voice input/paste button to enter selection mode -- this makes swiping the spacebar select text instead of just moving the cursor
 
-# Long swipes
+# Behaviour -> Enable long swipes
 ## Space
 Swipe from…
 - a to i
