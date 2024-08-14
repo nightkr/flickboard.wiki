@@ -12,6 +12,9 @@
 - Swipe right from backspace to delete a character in front of the cursor
 - Swipe up from spacebar to toggle showing symbols
 - Swipe down from enter for "zalgo mode"
+	- "Zalgo mode" lets you combine symbols and letters that FlickBoard doesn't automatically combine
+		- For example typing "c" and then "¨" doesn't combine normally, but you can force it with c-zalgo-¨ and get c̈
+		- You can also keep stacking some symbols and make ấ̀̊ for example
 - Circle the layout switch button to chance handedness (if the layout you're using makes it so that tapping it switches to numbers view)
 - Spacebar
 	- Swipe up to toggle showing symbols
