@@ -15,7 +15,9 @@
 	- "Zalgo mode" lets you combine symbols and letters that FlickBoard doesn't automatically combine
 		- For example typing "c" and then "¨" doesn't combine normally, but you can force it with c-zalgo-¨ and get c̈
 		- You can also keep stacking some symbols and make ấ̀̊ for example
-- Circle the layout switch button to chance handedness (if the layout you're using makes it so that tapping it switches to numbers view)
+- The layout switch button (looks kind of like 🔄)
+	- Circle to change handedness (if the layer you're using makes it so that tapping it switches to numbers/keypad view)
+	- Long press to switch letters to numbers view (doesn't do anything on layers with mini numbers)
 - Spacebar
 	- Swipe up to toggle showing symbols
 	- Drag-up-right for Ctrl
