@@ -19,7 +19,7 @@
 	- Circle to change handedness (if the layer you're using makes it so that tapping it switches to numbers/keypad view)
 	- Long press to switch letters to numbers view (doesn't do anything on layers with mini numbers)
 - Spacebar
-	- Swipe up to toggle showing symbols
+	- Swipe up to toggle showing symbols (if `Aesthetics -> Enable toggle show symbols gesture` is enabled)
 	- Drag-up-right for Ctrl
 		- Drag-up-right and back for Esc
 	- Drag-up-left for Alt
