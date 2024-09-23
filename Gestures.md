@@ -10,7 +10,6 @@
 - Counter-clockwise circle or swipe left and back on backspace for deleting a word
 - Clockwise circle, swipe right and back, or long press on backspace to delete a word in front of the cursor
 - Swipe right from backspace to delete a character in front of the cursor
-- Swipe up from spacebar to toggle showing symbols
 - Swipe down from enter for "zalgo mode"
 	- "Zalgo mode" lets you combine symbols and letters that FlickBoard doesn't automatically combine
 		- For example typing "c" and then "¨" doesn't combine normally, but you can force it with c-zalgo-¨ and get c̈
@@ -44,13 +43,13 @@ Fast actions are enabled by default. They make…
 
 # Behaviour -> Enable long swipes
 ## Space
-Swipe from…
-- a to i
-- h to r
-- t to s
+Swipe right starting from…
+- a
+- h
+- t
 
 ## Backspace
-Swipe from…
-- i to a
-- r to h
-- s to t
+Swipe left starting from…
+- i
+- r
+- s
