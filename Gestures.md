@@ -1,30 +1,41 @@
+# Gestures
 - Circle a letter (main key) for uppercase
-	- There's also a setting that makes clockwise numbers and counter-clockwise uppercase
+	- `Behaviour -> Type digit on clockwise circle` and `Behaviour -> Type digit on counter-clockwise circle` can change either (or both) circle directions from uppercase to digit instead
 - Swipe to and back from a letter for uppercase (secondary keys)
+- Long press makes digits (only for that tap)
 - To change the casing of a word put the cursor on or near it (to do the same with multiple words, select them instead) and then swipe to and back from *up shift* (on the "r" key) to move **up** through the options in this list and swipe to and back from *down shift* (also on the "r" key) to move **down** through the options in this list
 	- Uppercase all the letters
 	- Uppercase the first letter
 	- Lowercase the first letter
 	- Lowercase all the letters
-- Long press makes numbers (only for that tap)
-- Counter-clockwise circle or swipe left and back on backspace for deleting a word
-- Clockwise circle, swipe right and back, or long press on backspace to delete a word in front of the cursor
-- Swipe right from backspace to delete a character in front of the cursor
-- Swipe down from enter for "zalgo mode"
+
+## The layout switch button (looks kind of like 🔄)
+- Circle to change handedness (if the layer you're using makes it so that tapping it switches to numbers/keypad view)
+- Long press to switch letters to numbers view (doesn't do anything on layers with mini numbers)
+### The keyboard icon (looks kind of like ⌨️)
+- Swipe to and back to open your system's software keyboard switcher (IME selector)
+
+## Backspace
+- Counter-clockwise circle or swipe left and back for deleting a word
+- Clockwise circle, swipe right and back, or long press to delete a word in front of the cursor
+- Swipe right to delete a character in front of the cursor
+
+## Enter
+- Swipe up to send a new line
+- Swipe down for "zalgo mode"
 	- "Zalgo mode" lets you combine symbols and letters that FlickBoard doesn't automatically combine
 		- For example typing "c" and then "¨" doesn't combine normally, but you can force it with c-zalgo-¨ and get c̈
 		- You can also keep stacking some symbols and make ấ̀̊ for example
-- The layout switch button (looks kind of like 🔄)
-	- Circle to change handedness (if the layer you're using makes it so that tapping it switches to numbers/keypad view)
-	- Long press to switch letters to numbers view (doesn't do anything on layers with mini numbers)
-- Spacebar
-	- Drag-up-right for Ctrl
-		- Drag-up-right and back for Esc
-	- Drag-up-left for Alt
-	- If `Aesthetics -> Enable toggle show symbols/letters gestures` is enabled…
-		- Swipe up to toggle showing symbols
-			- Swipe up and back to toggle showing letters
 
+## Spacebar
+- Drag-up-right for Ctrl
+	- Drag-up-right and back for Esc
+- Drag-up-left for Alt
+- If `Aesthetics -> Enable toggle show symbols/letters gestures` is enabled…
+	- Swipe up to toggle showing symbols
+		- Swipe up and back to toggle showing letters
+
+# Tips and tricks
 > [!TIP]
 > **Swiping to the corners of a key**
 > 
@@ -44,13 +55,13 @@ Fast actions are enabled by default. They make…
 	- Tap the cut/copy/voice input/paste button to enter selection mode -- this makes swiping the spacebar select text instead of just moving the cursor
 
 # Behaviour -> Enable long swipes
-## Space
+## Space long swipes
 Swipe right starting from…
 - a
 - h
 - t
 
-## Backspace
+## Backspace long swipes
 Swipe left starting from…
 - i
 - r
