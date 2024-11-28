@@ -22,8 +22,8 @@
 
 ## Enter
 - Swipe up to send a new line
-- Swipe down for "zalgo mode"
-	- "Zalgo mode" lets you combine symbols and letters that FlickBoard doesn't automatically combine
+### The "Zalgo mode" icon (looks kind of like `[→←]`)
+- "Zalgo mode" lets you combine symbols and letters that FlickBoard doesn't automatically combine
 		- For example typing "c" and then "¨" doesn't combine normally, but you can force it with c-zalgo-¨ and get c̈
 		- You can also keep stacking some symbols and make ấ̀̊ for example
 
